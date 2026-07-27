@@ -1,0 +1,7 @@
+2026-07-13T10:15:32Z ERROR sshd Failed login for root
+2026-07-13T10:15:33Z INFO nginx Server started
+2026-07-13T10:15:34Z ERROR sshd Failed login for alice
+2026-07-13T10:15:35Z WARNING docker Container restarted
+2026-07-13T10:15:36Z ERROR sshd Failed login for bob
+2026-07-13T10:15:37Z INFO kubelet Pod scheduled
+2026-07-13T10:15:38Z DEBUG auth User authentication attempted
